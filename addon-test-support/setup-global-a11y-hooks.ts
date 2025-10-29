@@ -70,8 +70,8 @@ export function setupGlobalA11yHooks(
   let helpers = options?.helpers ?? DEFAULT_A11Y_TEST_HELPER_NAMES;
 
   helpers.forEach((helperName) => {
-    let hook = registerHook(helperName, 'end', async () => {
-      if (shouldForceAudit() && shouldAudit(helperName, 'end')) {
+    let hook = registerHook(helperName, 'end', async (...options) => {
+      if (shouldForceAudit() && shouldAudit(helperName, 'end', options)) {
         await audit(getRunOptions());
       }
     });

@@ -1,7 +1,7 @@
 import { AxeResults } from 'axe-core';
 
 export interface InvocationStrategy {
-  (helperName: string, label: string): boolean;
+  (helperName: string, label: string, options: any): boolean;
 }
 
 export interface A11yAuditReporter {
