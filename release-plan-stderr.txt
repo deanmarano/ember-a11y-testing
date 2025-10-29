@@ -1,0 +1,16 @@
+# Unlabeled Changes
+
+* `ember-a11y-testing`
+  * [#571](https://github.com/ember-a11y/ember-a11y-testing/pull/571) [internal] Drop ember-destroyable-polyfill that is no longer needed ([@acorncom](https://github.com/acorncom))
+  * [#572](https://github.com/ember-a11y/ember-a11y-testing/pull/572) [internal] Remove unused body-parser dependency ([@acorncom](https://github.com/acorncom))
+  * [#573](https://github.com/ember-a11y/ember-a11y-testing/pull/573) [enhancement] Tighten type imports ([@acorncom](https://github.com/acorncom))
+  * [#568](https://github.com/ember-a11y/ember-a11y-testing/pull/568) [internal] enable embroider tests in ci ([@void-mAlex](https://github.com/void-mAlex))
+  * [#567](https://github.com/ember-a11y/ember-a11y-testing/pull/567) Move component templates into app/components to resolve `ember-beta` errors. ([@deanmarano](https://github.com/deanmarano))
+  * [#565](https://github.com/ember-a11y/ember-a11y-testing/pull/565) Update prettier ([@deanmarano](https://github.com/deanmarano))
+  * [#558](https://github.com/ember-a11y/ember-a11y-testing/pull/558) bugfix: prefer using Testem.afterTests instead of QUnit.done ([@fivetanley](https://github.com/fivetanley))
+  * [#559](https://github.com/ember-a11y/ember-a11y-testing/pull/559) fix typescript context for integration tests ([@fivetanley](https://github.com/fivetanley))
+  * [#515](https://github.com/ember-a11y/ember-a11y-testing/pull/515) Allow wrapping the default reporter without having to rebuild it ([@acorncom](https://github.com/acorncom))
+  * [#530](https://github.com/ember-a11y/ember-a11y-testing/pull/530) Widen `@ember/test-helpers` peer dependency declaration ([@Turbo87](https://github.com/Turbo87))
+
+
+*Cannot plan release until the above changes are labeled*.
